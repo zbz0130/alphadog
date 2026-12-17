@@ -1,0 +1,2 @@
+# alphadog
+little alphago
